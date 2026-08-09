@@ -1,0 +1,6 @@
+{
+  "name": "KantinPintar",
+  "description": "Aplikasi Pemesanan Kantin Sekolah Pre-Order dengan kuota stok real-time, bukti transfer, dan dasbor rekap porsi harian admin kantin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
